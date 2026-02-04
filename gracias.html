@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Autosol | ¡Gracias!</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="shortcut icon" href="img/logoauto.ico" type="image/x-icon">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img src="img/logoauto.png" class="logo" alt="Autosol">
+      <div class="title">
+        <h1>Autosol</h1>
+        <p>Concesionario Oficial</p>
+      </div>
+    </header>
+
+    <div class="card">
+      <div class="body center-text" style="padding: 40px 20px;">
+        <span class="big-icon">🎉</span>
+        <h2 style="margin: 0 0 10px;">¡Muchas Gracias!</h2>
+        
+        <p id="msgNombre" style="font-size: 1.1em; color: var(--muted); margin-bottom: 24px;">
+          Hemos recibido tu encuesta correctamente.
+        </p>
+        
+        <p style="line-height: 1.6;">
+          Tu opinión es fundamental para que sigamos mejorando la experiencia Autosol.
+        </p>
+        
+        <div style="margin-top: 32px; border-top: 1px solid var(--border); padding-top: 24px;">
+          <p style="font-size: 0.9em; color: var(--muted); margin-bottom: 16px;">
+            Síguenos en nuestras redes para novedades:
+          </p>
+          <div class="social-links">
+            <a href="https://instagram.com" target="_blank" class="social-btn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              Instagram
+            </a>
+            <a href="https://facebook.com" target="_blank" class="social-btn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+              Facebook
+            </a>
+            <a href="https://autosol.com.ar" target="_blank" class="social-btn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+              Sitio Web
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const nombre = params.get('nombre');
+    if (nombre) {
+      document.getElementById('msgNombre').innerHTML = `Gracias, <strong style="color:var(--text)">${nombre}</strong>.<br>Hemos recibido tu encuesta correctamente.`;
+    }
+  </script>
+</body>
+</html>

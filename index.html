@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Autosol | Encuesta CEM</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="shortcut icon" href="img/logoauto.ico" type="image/x-icon">
+
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img src="img/logoauto.png" class="logo" alt="Autosol">
+      <div class="title">
+        <h1>Autosol | Encuesta CEM</h1>
+        <p>Tu opinión nos ayuda a mejorar el servicio.</p>
+      </div>
+    </header>
+
+    <div class="card">
+       <div class="topbar">
+    <div class="pill">Encuesta: <strong>Autosol CEM</strong></div>
+    <div class="pill" id="progressPill">Progreso: <strong>0%</strong></div>
+  </div>
+
+      <div class="body">
+        <div class="grid">
+          <div><label>Nombre</label><input id="nombre" /></div>
+          <div><label>Teléfono</label><input id="telefono" /></div>
+          <div><label>Chasis o VIN</label><input id="vin" placeholder="Ej: 9BW..." /></div>
+          <div><label>Sucursal</label>
+            <select id="sucursal"><option value="" disabled selected>Seleccionar</option><option>Jujuy</option><option>Salta</option><option>Tartagal</option></select>
+          </div>
+          <div><label>Asesor</label><input id="asesor" /></div>
+        </div>
+
+        <div class="section">Preguntas</div>
+        <div id="questions"></div>
+
+        <div class="section">Comentario (opcional)</div>
+        <textarea id="comentario" maxlength="500" placeholder="Máximo 500 caracteres"></textarea>
+
+        <div class="toast" id="toast"></div>
+      </div>
+
+      <div class="actions">
+        <button class="btn" id="btnReload" type="button">Recargar</button>
+        <button class="btn primary" id="btnSend" type="button">Enviar encuesta</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="bot-greeting">
+    <span style="font-size:22px">🤖</span>
+    <span>¡Hola! Soy <strong>SolBot</strong></span>
+  </div>
+
+  <div class="chatFab" id="chatFab">💬</div>
+  <div class="chatWin" id="chatWin">
+    <div class="chatHeader">
+      <strong>Ayuda Autosol</strong>
+      <button id="chatClose" style="border:none;background:transparent;color:#a9b7d6;cursor:pointer;font-size:16px">✕</button>
+    </div>
+    <div class="chatBody" id="chatBody">
+      <div class="bubble">Hola 👋 Elegí una opción:</div>
+      <div class="quick" id="quick"></div>
+    </div>
+  </div>
+
+  <script src="js/apps.js"></script>
+</body>
+</html>
